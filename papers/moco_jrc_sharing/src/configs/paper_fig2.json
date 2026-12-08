@@ -1,0 +1,12 @@
+{
+  "source": "Fig. 2 of the paper, read by eye at slot 1000 (about 3 % of the axis range); the paper prints no table",
+  "markov": {"SAA": 3200, "OBW": 450, "DP-OCO": 700, "MOCO": 230},
+  "adv": {"SAA": 5400, "OBW": 5000, "DP-OCO": 4250, "MOCO": 430},
+  "curve_slots": [200, 400, 600, 800, 1000],
+  "curves": {
+    "markov": {"SAA": [640, 1280, 1920, 2560, 3200], "OBW": [330, 420, 440, 450, 450],
+               "DP-OCO": [170, 300, 430, 560, 700], "MOCO": [100, 140, 170, 200, 230]},
+    "adv": {"SAA": [1100, 2200, 3250, 4300, 5400], "OBW": [1150, 2150, 3100, 4050, 5000],
+            "DP-OCO": [900, 1750, 2600, 3400, 4250], "MOCO": [300, 370, 400, 420, 430]}
+  }
+}
