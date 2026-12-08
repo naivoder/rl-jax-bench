@@ -1,0 +1,1 @@
+[{"sched": 0, "lr": 0.001, "seed": 0, "iters": 150, "pulses": 1228800, "final_val": 1.0, "epochs": 8, "recurrent": true, "flat_stopped": false, "log": "check_rppo_s0"}, {"sched": 0, "lr": 0.001, "seed": 1, "iters": 150, "pulses": 1228800, "final_val": 1.0, "epochs": 8, "recurrent": true, "flat_stopped": false, "log": "check_rppo_s0"}]
