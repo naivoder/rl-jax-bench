@@ -1,0 +1,15 @@
+{
+  "source": "values read by eye off the printed figures of the paper (good to about 0.02); no table is printed",
+  "fig5_at_slot_2000": {
+    "tasks": ["TDMA(4)", "q-ALOHA(0.8)", "FW-ALOHA(2)", "EB-ALOHA(3)", "TDMA(2)+q-ALOHA(0.1)", "TDMA(3)+q-ALOHA(0.6)"],
+    "gma_m3": [1.0, 0.80, 0.667, 0.845, 0.88, 0.54],
+    "dlma": [0.78, 0.70, 0.59, 0.75, 0.68, 0.47],
+    "optimal": [1.0, 0.80, 0.667, 0.845, 0.90, 0.54]
+  },
+  "fig9": {
+    "m3_zero_shot": 0.755, "m3_few_shot": 0.791,
+    "m1_zero_shot": 0.745, "m1_few_shot": 0.785,
+    "optimal": 0.792
+  },
+  "fig6_optimal_by_segment": [1.0, 0.90, 0.80, 0.667]
+}
