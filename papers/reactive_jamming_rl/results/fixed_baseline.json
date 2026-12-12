@@ -1,0 +1,142 @@
+{
+ "sampled_episodes_per_phase": 2000,
+ "hop_period": 1,
+ "rows": [
+  {
+   "mode": "pc",
+   "channels": 1,
+   "sigma_j2": 0.0,
+   "mod": null,
+   "sampled": 428.5360107421875,
+   "sampled_se": 6.587092116205895e-07,
+   "exact": 428.53710809434324
+  },
+  {
+   "mode": "pc",
+   "channels": 1,
+   "sigma_j2": 0.0001,
+   "mod": null,
+   "sampled": 428.5360107421875,
+   "sampled_se": 6.587092116205895e-07,
+   "exact": 428.5371080955266
+  },
+  {
+   "mode": "pc",
+   "channels": 1,
+   "sigma_j2": 0.001,
+   "mod": null,
+   "sampled": 724.3832397460938,
+   "sampled_se": 3.540640354156494,
+   "exact": 719.3279362617893
+  },
+  {
+   "mode": "pcam",
+   "channels": 1,
+   "sigma_j2": 0.0,
+   "mod": 2.0,
+   "sampled": 11353.849609375,
+   "sampled_se": 9.426678843738046e-06,
+   "exact": 11353.851664676575
+  },
+  {
+   "mode": "pcam",
+   "channels": 1,
+   "sigma_j2": 0.0001,
+   "mod": 2.0,
+   "sampled": 11353.849609375,
+   "sampled_se": 9.426678843738046e-06,
+   "exact": 11353.851664676737
+  },
+  {
+   "mode": "pcam",
+   "channels": 1,
+   "sigma_j2": 0.001,
+   "mod": 2.0,
+   "sampled": 11391.9609375,
+   "sampled_se": 0.4561029374599457,
+   "exact": 11391.311002153237
+  },
+  {
+   "mode": "pcam",
+   "channels": 2,
+   "sigma_j2": 0.0,
+   "mod": 16.0,
+   "sampled": 48656.640625,
+   "sampled_se": 19.33857536315918
+  },
+  {
+   "mode": "pcam",
+   "channels": 2,
+   "sigma_j2": 0.0001,
+   "mod": 16.0,
+   "sampled": 48656.640625,
+   "sampled_se": 19.33857536315918
+  },
+  {
+   "mode": "pcam",
+   "channels": 2,
+   "sigma_j2": 0.001,
+   "mod": 16.0,
+   "sampled": 48656.640625,
+   "sampled_se": 19.33857536315918
+  }
+ ],
+ "period_sweep": [
+  {
+   "mode": "pcam",
+   "period": 1,
+   "mod": 16.0,
+   "sampled": 48766.17578125,
+   "sampled_se": 37.97662353515625
+  },
+  {
+   "mode": "pcam",
+   "period": 2,
+   "mod": 16.0,
+   "sampled": 30268.95703125,
+   "sampled_se": 38.2137336730957
+  },
+  {
+   "mode": "pcam",
+   "period": 5,
+   "mod": 16.0,
+   "sampled": 19360.13671875,
+   "sampled_se": 38.933692932128906
+  },
+  {
+   "mode": "pcam",
+   "period": 10,
+   "mod": 16.0,
+   "sampled": 15655.5595703125,
+   "sampled_se": 37.82625961303711
+  },
+  {
+   "mode": "pcam",
+   "period": 25,
+   "mod": 16.0,
+   "sampled": 13453.8701171875,
+   "sampled_se": 38.52102279663086
+  },
+  {
+   "mode": "pcam",
+   "period": 50,
+   "mod": 2.0,
+   "sampled": 13149.701171875,
+   "sampled_se": 5.4758830070495605
+  },
+  {
+   "mode": "pcam",
+   "period": 100,
+   "mod": 2.0,
+   "sampled": 13099.330078125,
+   "sampled_se": 5.507203578948975
+  },
+  {
+   "mode": "pcam",
+   "period": 200,
+   "mod": 2.0,
+   "sampled": 13073.2763671875,
+   "sampled_se": 5.5247802734375
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "arXiv 2510.02265v1, Tables II-V (total reward = sum over 20 000 episodes of the per-episode mean reward)",
+  "table_ii_pc_single_channel": {
+    "rl": {"0": 36552.44, "1e-4": 34849.52, "1e-3": 31264.54},
+    "fixed": {"0": 428.54, "1e-4": 428.54, "1e-3": 717.91}
+  },
+  "table_iii_pcam_single_channel": {
+    "rl": {"0": 37053.69, "1e-4": 36055.70, "1e-3": 33905.70},
+    "fixed": {"0": 12059.80, "1e-4": 12059.80, "1e-3": 12272.49}
+  },
+  "table_iv_pcam_two_channels": {
+    "rl": {"0": 43736.50, "1e-4": 43057.46, "1e-3": 41183.54},
+    "fixed": {"0": 22195.21, "1e-4": 22195.21, "1e-3": 22461.99}
+  },
+  "table_v_sigma_0_pcam": {
+    "discrete_single": 37053.69, "continuous_single": 35972.87,
+    "discrete_multi": 43736.50, "continuous_multi": 39439.82
+  },
+  "table_i": {
+    "p_max": 1.0, "tau_low": 0.2, "tau_high": 0.4, "power_levels": 101, "n_samples": 1,
+    "episode_length": 200, "total_episodes": 20000, "p_i": 100, "sigma_r2": 0.1,
+    "h_tj": [0.5, 1.0, 0.5, 1.0], "alpha": 0.1, "gamma": 0.95,
+    "eps_start": 1.0, "eps_final": 0.01, "eps_decay": 0.999
+  },
+  "two_channel": {"channels": 2, "p": 0.8, "q": 0.2}
+}
